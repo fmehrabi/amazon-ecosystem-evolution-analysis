@@ -1,0 +1,7 @@
+﻿year,trajectory_evidence_total,event_count,state_count,market_scope_current_count,market_scope_new_count,market_scope_ambiguous_count,market_scope_not_applicable_count,locus_internal_count,locus_external_count,locus_mixed_count,locus_ambiguous_count,locus_not_applicable_count,q1_current_internal_count,q2_current_external_count,current_mixed_count,current_ambiguous_locus_count,current_not_applicable_locus_count,ambiguous_scope_count,not_applicable_scope_count,acquisition_event_count,internal_development_event_count,market_expansion_event_count,restructuring_event_count,other_strategic_event_count,ambiguous_event_type_count,completed_or_ongoing_event_count,planned_or_committed_event_count,ambiguous_event_status_count,cross_year_repeat_evidence_count,provisional_firm_year_configuration,primary_configuration_evidence,secondary_configuration_evidence,major_events_summary,persistent_states_summary,mixed_architecture_or_counterevidence,year_to_year_change_interpretation,synthesis_confidence,synthesis_note
+2020,45,15,30,30,0,2,13,17,7,12,2,7,11,3,9,1,6,2,13,0,6,5,1,1,2,11,4,0,24,,,,,,,,,
+2021,50,15,35,34,0,2,14,19,9,12,2,8,13,4,9,1,7,2,14,1,6,5,0,1,2,10,5,0,38,,,,,,,,,
+2022,52,15,37,34,0,3,15,19,9,14,2,8,11,4,11,1,7,3,15,1,6,5,0,1,2,10,4,1,38,,,,,,,,,
+2023,52,14,38,36,0,1,15,18,10,14,2,8,12,5,11,1,7,1,15,1,5,5,0,2,1,11,3,0,40,,,,,,,,,
+2024,53,14,39,36,0,2,15,19,9,14,3,8,13,4,11,1,7,2,15,0,6,5,0,1,2,11,3,0,42,,,,,,,,,
+2025,53,15,38,37,0,1,15,19,10,14,2,8,13,5,11,1,7,1,15,0,6,5,0,2,2,10,5,0,35,,,,,,,,,

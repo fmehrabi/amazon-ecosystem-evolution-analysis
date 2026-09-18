@@ -1,0 +1,20 @@
+{
+  "annotation_exists": true,
+  "trajectory_evidence_exists": true,
+  "firm_year_synthesis_exists": true,
+  "trajectory_reconstruction_exists": true,
+  "trajectory_manifest_exists": true,
+  "trajectory_rows": 305,
+  "trajectory_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "firm_year_records": 6,
+  "trajectory_reconstruction_records": 6,
+  "final_trajectory_class": "Current-Market Internal-Led Hybrid Deepening with Selective External Complement Integration",
+  "validation_status": "PASS"
+}
