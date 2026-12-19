@@ -1,0 +1,9 @@
+split,actual,predicted_EVENT,predicted_STATE,predicted_CONTEXT,predicted_IRRELEVANT
+development,EVENT,5,0,0,0
+development,STATE,0,7,0,1
+development,CONTEXT,0,1,18,1
+development,IRRELEVANT,0,0,1,36
+final_test,EVENT,6,0,1,1
+final_test,STATE,1,9,0,0
+final_test,CONTEXT,0,0,21,1
+final_test,IRRELEVANT,2,0,0,37

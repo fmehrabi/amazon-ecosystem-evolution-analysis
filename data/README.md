@@ -1,18 +1,5 @@
-# Raw Data Sources
+# Data
 
-This directory contains metadata and references for original data sources.
+`AMZN_2020_2025_annotation_final.xlsx` is the frozen AI-assisted adjudicated annotation workbook from public Amazon strategic disclosures for 2020–2025. It contains 1,396 semantic units, including 305 trajectory-relevant EVENT/STATE units and two adjudication record sheets.
 
-The study uses publicly available Amazon strategic disclosures
-covering 2020-2025.
-
-Original documents are not redistributed here.
-Only source information and metadata are provided.
-
-
-year	source_type	    source	                    description
-2020	Annual Report	Amazon Annual Report 2020	Strategic disclosures
-2021	Annual Report	Amazon Annual Report 2021	Strategic disclosures
-2022	Annual Report	Amazon Annual Report 2022	Strategic disclosures
-2023	Annual Report	Amazon Annual Report 2023	Strategic disclosures
-2024	Annual Report	Amazon Annual Report 2024	Strategic disclosures
-2025	Annual Report	Amazon Annual Report 2025	Strategic disclosures
+The workbook is preserved unchanged from the original repository. The original annual reports are not bundled. See [methodology](../docs/methodology.md) for scope definitions, data lineage and limitations.

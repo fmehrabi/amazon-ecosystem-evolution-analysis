@@ -20,3 +20,8 @@ Thumbs.db
 # IDE files
 .vscode/
 .idea/
+# Local documents and model weights (not included in public snapshot)
+~$*
+.env
+*.safetensors
+pytorch_model.bin
