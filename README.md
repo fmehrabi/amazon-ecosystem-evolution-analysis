@@ -11,16 +11,17 @@ Amazon’s annual disclosures were segmented into 1,396 semantic units. A struct
 
 ![Analytical framework](results/figure_01.png)
 
-## Main findings
+## Key insights
 
-- **Market scope:** 207 of 305 relevant units concerned existing domains; 11 were ambiguous, 87 were not applicable, and none received an explicit new-domain code under the adopted definitions.
-- **Events and states:** 60 of 88 event units (68.2%) were coded internal. Of 217 state units, 125 (57.6%) were coded mixed or external.
-- **Alternative counts:** After consolidating exact repeated texts, 38 of 49 distinct event texts were internal, and 63 of 95 distinct state texts were mixed or external.
-- **Model evaluation:** On the 2025 temporal test set (n=79), the relevance classifier achieved 92.4% accuracy and 0.889 macro-F1. Event recall was 0.750 (6 of 8 reference events).
+- **An ecosystem can evolve within established domains.** The disclosures suggest that development can involve strengthening infrastructure, services and relationships already within the ecosystem, rather than necessarily crossing into a new market.
+- **Expansion and new-market entry are different.** A company can extend its products, capacity or reach within an existing domain. In this study, no relevant passage was explicitly coded as entry into a new domain under the adopted definitions.
+- **Internal capabilities and external participation coexist.** Strategic actions were often described in terms of capabilities controlled by Amazon, while ongoing ecosystem configurations frequently involved external organizations. This suggests a hybrid architecture rather than an exclusively internal or external one.
+- **The pattern persists across several descriptive checks.** The contrast between events and states remained visible when exact repeated texts were consolidated and when original capability labels were used. Its interpretation remains sensitive to coding choices and reporting practices.
+- **AI is part of the context, not an established cause.** AI-related investments illustrate how capabilities can develop through internal and external activity, but this study does not measure AI’s effect on ecosystem evolution.
 
 ![Events and ecosystem states](results/figure_06.png)
 
-The observations are consistent with an interpretation of **ecosystem deepening**: internal capability reinforcement alongside external participation in established domains. This is a descriptive interpretation, not a tested causal mechanism. A zero new-domain code is not proof that Amazon never entered a new market. Counts describe disclosure passages rather than independent actions, strategic impact, or growth; AI’s effect on evolution is not measured. Coding was AI-assisted and not independently blinded.
+Together, these findings are consistent with **ecosystem deepening**: reinforcing and recombining capabilities within established domains. This is a descriptive interpretation, not a tested causal mechanism. A zero new-domain code does not prove that Amazon never entered a new market. Counts refer to disclosure passages rather than independent actions, strategic impact or growth; coding was AI-assisted and not independently blinded. The research report presents the underlying counts, model evaluation and further limitations.
 
 ## Research report
 
