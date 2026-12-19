@@ -3,29 +3,36 @@
 
 **Farhad Mehrabi** · [Research portfolio](https://fmehrabi.github.io/FARHAD/research/)
 
-Part of a broader research project on digital ecosystems, this exploratory case study examines how a mature ecosystem evolves within established market domains and through relationships with external organizations. AI provides both strategic context and a computational research tool; its causal effect is not estimated.
+Part of a broader research project on digital ecosystem evolution, this exploratory longitudinal case study examines Amazon’s strategic development between 2020 and 2025, a period characterized by rapid advances in artificial intelligence and digital technologies.
 
 ## Research question
 
-**Do mature digital ecosystems need to enter new markets to evolve, or can they continue to develop within established domains?** This study examines Amazon’s 2020–2025 disclosures during a period of rapid advances in AI.
+**Do mature digital ecosystems need to enter new markets to evolve, or can they continue to develop within established domains?**
 
 ## Research approach
 
-Annual disclosures were segmented into 1,396 semantic units; 305 were classified as strategically relevant, comprising 88 events and 217 states. The analysis combined **longitudinal content analysis, AI-assisted annotation, targeted review and descriptive sensitivity checks** to examine market scope and capability locus. A **DistilBERT classifier** was separately evaluated for strategic-relevance screening.
+Annual disclosures were segmented into 1,396 semantic units, of which 305 were classified as strategically relevant (88 events and 217 states). The research combined:
+
+- Longitudinal content analysis of corporate disclosures
+- AI-assisted semantic annotation and targeted review of market scope and capability locus
+- Transformer-based text classification using **DistilBERT**, evaluated separately for strategic-relevance screening
+- Descriptive sensitivity analysis and longitudinal evidence synthesis
 
 ![Analytical framework](results/figure_01.png)
 
-## What the study suggests
+## Research insights and strategic implications
 
-- **An ecosystem can evolve within established domains.** The disclosures suggest that development can involve strengthening infrastructure, services and relationships already within the ecosystem, rather than necessarily crossing into a new market.
-- **Expansion and new-market entry are different.** A company can extend its products, capacity or reach within an existing domain. In this study, no relevant passage was explicitly coded as entry into a new domain under the adopted definitions.
-- **Internal capabilities and external participation coexist.** Strategic actions were often described in terms of capabilities controlled by Amazon, while ongoing ecosystem configurations frequently involved external organizations. This suggests a hybrid architecture rather than an exclusively internal or external one.
-- **The pattern persists across several descriptive checks.** The contrast between events and states remained visible when exact repeated texts were consolidated and when original capability labels were used. Its interpretation remains sensitive to coding choices and reporting practices.
-- **AI is part of the context, not an established cause.** AI-related investments illustrate how capabilities can develop through internal and external activity, but this study does not measure AI’s effect on ecosystem evolution.
+**1. Ecosystem evolution beyond market expansion.** The evidence suggests that the evolution of Amazon’s digital ecosystem was largely oriented towards strengthening and extending its existing domains. A mature ecosystem can evolve through the development of services, infrastructure, technological capabilities, and existing relationships without necessarily crossing into new market domains. This pattern provides a basis for conceptualizing ecosystem evolution through *ecosystem deepening*.
 
-![Events and ecosystem states](results/figure_06.png)
+**2. Internal capabilities and external complementarity.** A distinctive finding is the difference between strategic actions and ongoing ecosystem configurations. While reported strategic actions were predominantly associated with internal capabilities, descriptions of established ecosystem configurations frequently involved external participants. This pattern is consistent with a hybrid model of ecosystem evolution in which the reinforcement of internally controlled capabilities coexists with access to complementary external resources and expertise.
 
-Together, these findings are consistent with **ecosystem deepening**: reinforcing and recombining capabilities within established domains. This is a descriptive interpretation, not a tested causal mechanism. A zero new-domain code does not prove that Amazon never entered a new market. Counts refer to disclosure passages rather than independent actions, strategic impact or growth; coding was AI-assisted and not independently blinded. The research report presents the underlying counts, model evaluation and further limitations.
+![Capability locus across strategic events and ecosystem states](results/figure_06.png)
+
+**3. Strategic continuity over time.** These patterns remained relatively consistent across the six-year observation period. The evidence points towards the continued reinforcement and reconfiguration of an established ecosystem architecture rather than distinct annual shifts in strategic direction.
+
+Together, these insights suggest that understanding the evolution of mature digital ecosystems requires attention not only to changes in market boundaries but also to changes in capabilities and relationships within those boundaries.
+
+![Conceptual interpretation of internal-led hybrid ecosystem deepening](results/figure_13.png)
 
 ## Research report
 
@@ -39,14 +46,6 @@ python src/reproduce.py
 ```
 
 The script audits the frozen annotation and archived predictions. The release does not provide all materials needed to reproduce raw-document segmentation, retrain the classifier or perform independent validation. See [methodology and reproducibility notes](docs/methodology.md).
-
-## Research in perspective
-
-**The question:** Can an established digital ecosystem evolve without entering a new market?
-
-**The approach:** Combine longitudinal analysis of corporate disclosures with AI-assisted annotation, targeted review, transformer-based relevance classification and sensitivity checks.
-
-**The insight:** The observed evidence is consistent with **ecosystem deepening**: development within established domains alongside internal capability reinforcement and external participation. This case is descriptive; it does not establish that AI caused the observed pattern or that Amazon never entered a new market.
 
 ## Repository contents
 
