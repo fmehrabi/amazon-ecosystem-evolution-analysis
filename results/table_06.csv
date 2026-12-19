@@ -1,0 +1,3 @@
+﻿Evaluation,N,Correct,Accuracy,Macro-F1
+2024 validation,70,66,94.3%,0.940
+2025 test,79,73,92.4%,0.889
