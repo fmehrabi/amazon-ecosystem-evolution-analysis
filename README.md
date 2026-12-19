@@ -5,13 +5,17 @@
 
 Part of a broader research project on digital ecosystems, this exploratory case study examines how a mature ecosystem evolves within established market domains and through relationships with external organizations. AI provides both strategic context and a computational research tool; its causal effect is not estimated.
 
+## Research question
+
+**Do mature digital ecosystems need to enter new markets to evolve, or can they continue to develop within established domains?** This study examines Amazon’s 2020–2025 disclosures during a period of rapid advances in AI.
+
 ## Research approach
 
-Amazon’s annual disclosures were segmented into 1,396 semantic units. A structured framework was used to examine market scope and capability locus, combining AI-assisted annotation and targeted review with descriptive and longitudinal analysis. The final corpus contains 305 relevant units: 88 strategic events and 217 ongoing states. A DistilBERT classifier was evaluated separately for strategic-relevance screening.
+Annual disclosures were segmented into 1,396 semantic units; 305 were classified as strategically relevant, comprising 88 events and 217 states. The analysis combined **longitudinal content analysis, AI-assisted annotation, targeted review and descriptive sensitivity checks** to examine market scope and capability locus. A **DistilBERT classifier** was separately evaluated for strategic-relevance screening.
 
 ![Analytical framework](results/figure_01.png)
 
-## Key insights
+## What the study suggests
 
 - **An ecosystem can evolve within established domains.** The disclosures suggest that development can involve strengthening infrastructure, services and relationships already within the ecosystem, rather than necessarily crossing into a new market.
 - **Expansion and new-market entry are different.** A company can extend its products, capacity or reach within an existing domain. In this study, no relevant passage was explicitly coded as entry into a new domain under the adopted definitions.
@@ -36,12 +40,20 @@ python src/reproduce.py
 
 The script audits the frozen annotation and archived predictions. The release does not provide all materials needed to reproduce raw-document segmentation, retrain the classifier or perform independent validation. See [methodology and reproducibility notes](docs/methodology.md).
 
+## Research in perspective
+
+**The question:** Can an established digital ecosystem evolve without entering a new market?
+
+**The approach:** Combine longitudinal analysis of corporate disclosures with AI-assisted annotation, targeted review, transformer-based relevance classification and sensitivity checks.
+
+**The insight:** The observed evidence is consistent with **ecosystem deepening**: development within established domains alongside internal capability reinforcement and external participation. This case is descriptive; it does not establish that AI caused the observed pattern or that Amazon never entered a new market.
+
 ## Repository contents
 
 | Path | Contents |
 | --- | --- |
 | `data/` | Frozen annotation workbook |
 | `models/` | Archived classifier experiments and predictions |
-| `src/` and `results/` | Audit script and generated outputs |
+| `src/` | Evidence audit script |
 | `docs/` | Research report and methodology |
 | `results/` | Figures, tables and evidence audit outputs |
